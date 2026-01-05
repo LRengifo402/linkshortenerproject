@@ -25,7 +25,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: 'Link Shortener - Shorten Links, Amplify Reach',
-  description: 'Transform long URLs into short, memorable links. Track performance, manage campaigns, and share with confidence.',
+  description:
+    'Transform long URLs into short, memorable links. Track performance, manage campaigns, and share with confidence.',
 };
 
 export default function RootLayout({
@@ -47,9 +48,11 @@ export default function RootLayout({
             <Logo />
             <div className="flex items-center gap-4">
               <SignedOut>
-                <SignInButton />
-                <SignUpButton>
-                  <Button className="bg-[#6c47ff] text-white rounded-full">
+                <SignInButton mode="modal">
+                  <Button variant="ghost">Sign in</Button>
+                </SignInButton>
+                <SignUpButton mode="modal">
+                  <Button className="bg-[#6c47ff] text-white rounded-full hover:bg-[#6c47ff]/90">
                     Sign Up
                   </Button>
                 </SignUpButton>
